@@ -1,0 +1,12 @@
+[submodule "skills/rising-sea"]
+	path = skills/rising-sea
+	url = https://github.com/sch246/rising-sea-skill.git
+[submodule "skills/catnest"]
+	path = skills/catnest
+	url = https://github.com/sch246/catnest.git
+[submodule "skills/ui-craft"]
+	path = skills/ui-craft
+	url = https://github.com/sch246/ui-craft-skill.git
+[submodule "skills/write-a-skill"]
+	path = skills/write-a-skill
+	url = https://github.com/sch246/write-a-skill.git

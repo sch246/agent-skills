@@ -1,0 +1,32 @@
+{
+  "skills": [
+    {
+      "name": "rising-sea",
+      "repo": "https://github.com/sch246/rising-sea-skill.git",
+      "submodule": "skills/rising-sea",
+      "skillSubdir": ".",
+      "summary": "Grothendieck-style rising-sea engineering methodology: tension discovery, decomposition to obviousness, and unclosed gates"
+    },
+    {
+      "name": "catnest",
+      "repo": "https://github.com/sch246/catnest.git",
+      "submodule": "skills/catnest",
+      "skillSubdir": "skills/catnest",
+      "summary": "Self-maintaining human-AI engineering workflow with shared canon, context recipes, probes, and metabolic logs"
+    },
+    {
+      "name": "ui-craft",
+      "repo": "https://github.com/sch246/ui-craft-skill.git",
+      "submodule": "skills/ui-craft",
+      "skillSubdir": ".",
+      "summary": "UI craft & spatial language: core tensions, backstage-first symptom replacements, and real-world anti-pattern tombstones"
+    },
+    {
+      "name": "write-a-skill",
+      "repo": "https://github.com/sch246/write-a-skill.git",
+      "submodule": "skills/write-a-skill",
+      "skillSubdir": ".",
+      "summary": "Non-prohibition experience distillation guide for writing durable agent skills for future self and subagents"
+    }
+  ]
+}
