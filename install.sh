@@ -10,6 +10,7 @@ declare -A REPO_URLS=(
   [catnest]="https://github.com/sch246/catnest.git"
   [ui-craft]="https://github.com/sch246/ui-craft-skill.git"
   [write-a-skill]="https://github.com/sch246/write-a-skill.git"
+  [roleplay-direction]="https://github.com/sch246/roleplay-direction-skill.git"
 )
 
 declare -A SKILL_SUBDIRS=(
@@ -17,6 +18,7 @@ declare -A SKILL_SUBDIRS=(
   [catnest]="skills/catnest"
   [ui-craft]="."
   [write-a-skill]="."
+  [roleplay-direction]="."
 )
 
 if [ "$#" -gt 0 ]; then

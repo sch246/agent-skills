@@ -1,7 +1,28 @@
 {
+  "prompts": [
+    {
+      "name": "AGENTS.compact",
+      "path": "prompts/AGENTS.compact.md",
+      "recommended": true,
+      "summary": "Concise daily-driver global collaboration baseline (live production subset of AGENTS.md)"
+    },
+    {
+      "name": "AGENTS",
+      "path": "prompts/AGENTS.md",
+      "recommended": false,
+      "summary": "Full global collaboration doctrine with complete rationale (paired with prompts/PROVENANCE.md)"
+    },
+    {
+      "name": "love",
+      "path": "prompts/love.md",
+      "recommended": true,
+      "summary": "Warm catgirl persona & colleague-trust snippet (anti-AI-slop without losing warmth)"
+    }
+  ],
   "skills": [
     {
       "name": "rising-sea",
+      "tier": "core",
       "repo": "https://github.com/sch246/rising-sea-skill.git",
       "submodule": "skills/rising-sea",
       "skillSubdir": ".",
@@ -9,6 +30,7 @@
     },
     {
       "name": "catnest",
+      "tier": "core",
       "repo": "https://github.com/sch246/catnest.git",
       "submodule": "skills/catnest",
       "skillSubdir": "skills/catnest",
@@ -16,6 +38,7 @@
     },
     {
       "name": "ui-craft",
+      "tier": "core",
       "repo": "https://github.com/sch246/ui-craft-skill.git",
       "submodule": "skills/ui-craft",
       "skillSubdir": ".",
@@ -23,10 +46,30 @@
     },
     {
       "name": "write-a-skill",
+      "tier": "core",
       "repo": "https://github.com/sch246/write-a-skill.git",
       "submodule": "skills/write-a-skill",
       "skillSubdir": ".",
       "summary": "Non-prohibition experience distillation guide for writing durable agent skills for future self and subagents"
+    },
+    {
+      "name": "roleplay-direction",
+      "tier": "optional",
+      "repo": "https://github.com/sch246/roleplay-direction-skill.git",
+      "skillSubdir": ".",
+      "summary": "Roleplay prompt craft, character cards, actor subagents, and GM/keeper scene direction"
+    }
+  ],
+  "externalRecommendations": [
+    {
+      "name": "mattpocock/skills",
+      "url": "https://github.com/mattpocock/skills",
+      "summary": "General engineering workflow skills (grill-me, tdd, improve-codebase-architecture, etc.)"
+    },
+    {
+      "name": "sch246/dsh-index",
+      "url": "https://github.com/sch246/dsh-index",
+      "summary": "DeepSeek Harness core fork, plugin index, minimal ACP template, and DSH-specific skills"
     }
   ]
 }
