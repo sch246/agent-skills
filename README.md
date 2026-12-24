@@ -2,7 +2,7 @@
 
 当前活跃使用的核心 Agent 协作体系索引仓，分两层组织：
 
-- **第 0 层（常驻全局底线）**：[`prompts/AGENTS.md`](prompts/AGENTS.md) —— 跨宿主（DSH / Antigravity / Codex / Claude 等）通用的 Ultra Plus 全局协作底线（道法术与唤醒征兆、穿透性验证、同事式派单与主代理注意力上移、需求纠偏、行动预期对齐与四座高频反方案墓碑），配套一手原矿 [`prompts/PROVENANCE.md`](prompts/PROVENANCE.md)。
+- **第 0 层（常驻全局底线）**：[`prompts/AGENTS.md`](prompts/AGENTS.md) —— 跨宿主（DSH / Antigravity / Codex / Claude 等）通用的全局协作底线（道法术衍生关系、穿透性与破环、守其虚与同事式协作、经历与解释解耦、过去↔未来双向信任与引导克制、明确的工程操作边界），配套逐字核验的一手原矿 [`prompts/PROVENANCE.md`](prompts/PROVENANCE.md)。
 - **第 1 层（活跃专项 Skill）**：四大核心 Skill 均以独立仓库对称维护，本仓通过 Git Submodule 引用，不维护重复副本。
 
 ## 活跃核心 Skill
