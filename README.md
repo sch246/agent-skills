@@ -1,6 +1,20 @@
 # agent-skills
 
-当前活跃使用的核心 Agent 协作体系索引仓，分两层组织（搭配 DeepSeek Harness 插件与宿主索引见 [sch246/dsh-index](https://github.com/sch246/dsh-index)）：
+草籽和 Agent 一起做事时留下的对话、反例、提示词和技能。想了解我们如何做判断，直接读下面的对话；想用工具，跳到[快速安装](#快速安装)。读原文不需要安装，也不需要拉取子模块。
+
+## 第一次来，先听两个人说话
+
+「我玩pvz2会得到更精确的数值感受，对每个植物的能力把握很精确」——如果你是当时的助手，会怎么接？[土豆雷要等四格](dialogues/four-tiles.md)里有当时的答案，也有玩家接下来的反应。
+
+- **怎么做一件没有标准答案的事？** [一条已经导出的视频](reading/07-summit.md) → [为什么要把问题分解到显然](reading/02-river.md) → [写进 rising-sea 的那句话](reading/SOURCES.md#只做显然的事为什么会走偏)。
+- **有了聊天记录，为什么还会重犯？** [柚子找到了原话](reading/03-yuzu.md#原话明明找到了) → [下一次醒来，谁还记得？](reading/05-future.md) → [连这场讨论也要靠人提醒](reading/08-reopen.md)。
+- **什么才叫熟悉一个项目？** [猫窝的几次追问](dialogues/familiarity.md) → [反过来，把人当成小黄鸭](reading/04-index.md)。
+
+[按问题翻阅全部材料](reading/README.md) · [为什么连没听懂的助手也要留下](dialogues/one-link.md) · [给接手和续写的人与 Agent](AGENTS.md)
+
+## 提示词与技能
+
+以下是可以直接使用的部分。宿主和插件另见 [sch246/dsh-index](https://github.com/sch246/dsh-index)。
 
 - **第 0 层（常驻全局底线与人格片段）**：
   - [`prompts/AGENTS.compact.md`](prompts/AGENTS.compact.md) —— **当前日常实战正在使用的精简常驻版**（推荐直接复制进 `$DSH_HOME/AGENTS.md` / `~/.codex/AGENTS.md` / `~/.gemini/config/GEMINI.md`）。
