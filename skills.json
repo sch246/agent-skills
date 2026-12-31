@@ -53,11 +53,26 @@
       "summary": "Non-prohibition experience distillation guide for writing durable agent skills for future self and subagents"
     },
     {
+      "name": "agent-era-common-sense",
+      "tier": "core",
+      "repo": "https://github.com/sch246/agent-era-common-sense-skill.git",
+      "submodule": "skills/agent-era-common-sense",
+      "skillSubdir": ".",
+      "summary": "2026+ Agent & Vibe Coding baseline calibration: high-frequency tool loops, backstage-first craft, and community expression"
+    },
+    {
       "name": "roleplay-direction",
       "tier": "optional",
       "repo": "https://github.com/sch246/roleplay-direction-skill.git",
       "skillSubdir": ".",
       "summary": "Roleplay prompt craft, character cards, actor subagents, and GM/keeper scene direction"
+    },
+    {
+      "name": "rmcp",
+      "tier": "optional",
+      "repo": "https://github.com/sch246/remote-mcp.git",
+      "skillSubdir": "skills/rmcp",
+      "summary": "Zero-dependency remote Linux/Windows, jump-host, and NAT-isolated node operation via rmcp CLI"
     }
   ],
   "externalRecommendations": [

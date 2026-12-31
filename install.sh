@@ -10,7 +10,9 @@ declare -A REPO_URLS=(
   [catnest]="https://github.com/sch246/catnest.git"
   [ui-craft]="https://github.com/sch246/ui-craft-skill.git"
   [write-a-skill]="https://github.com/sch246/write-a-skill.git"
+  [agent-era-common-sense]="https://github.com/sch246/agent-era-common-sense-skill.git"
   [roleplay-direction]="https://github.com/sch246/roleplay-direction-skill.git"
+  [rmcp]="https://github.com/sch246/remote-mcp.git"
 )
 
 declare -A SKILL_SUBDIRS=(
@@ -18,13 +20,15 @@ declare -A SKILL_SUBDIRS=(
   [catnest]="skills/catnest"
   [ui-craft]="."
   [write-a-skill]="."
+  [agent-era-common-sense]="."
   [roleplay-direction]="."
+  [rmcp]="skills/rmcp"
 )
 
 if [ "$#" -gt 0 ]; then
   TARGETS=("$@")
 else
-  TARGETS=(rising-sea catnest ui-craft write-a-skill)
+  TARGETS=(rising-sea catnest ui-craft write-a-skill agent-era-common-sense)
 fi
 
 for name in "${TARGETS[@]}"; do

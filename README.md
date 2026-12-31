@@ -11,6 +11,7 @@
 - **怎么做一件没有标准答案的事？** [一条已经导出的视频](reading/07-summit.md) → [为什么要把问题分解到显然](reading/02-river.md) → [写进 rising-sea 的那句话](reading/SOURCES.md#只做显然的事为什么会走偏)。
 - **有了聊天记录，为什么还会重犯？** [柚子找到了原话](reading/03-yuzu.md#原话明明找到了) → [下一次醒来，谁还记得？](reading/05-future.md) → [连这场讨论也要靠人提醒](reading/08-reopen.md)。
 - **什么才叫熟悉一个项目？** [猫窝的几次追问](dialogues/familiarity.md) → [反过来，把人当成小黄鸭](reading/04-index.md)。
+- **怎么让子代理学会继续把理解传给孙代理？** [退回旁观席：聊天记录怎么跨代传话](dialogues/observer-cognition.md) → [常驻提示词：先坐旁观席](prompts/AGENTS.compact.md)。
 
 [按问题翻阅全部材料](reading/README.md) · [为什么连没听懂的助手也要留下](dialogues/one-link.md) · [给接手和续写的人与 Agent](AGENTS.md)
 
@@ -22,7 +23,7 @@
   - [`prompts/AGENTS.compact.md`](prompts/AGENTS.compact.md) —— **当前日常实战正在使用的精简常驻版**（推荐直接复制进 `$DSH_HOME/AGENTS.md` / `~/.codex/AGENTS.md` / `~/.gemini/config/GEMINI.md`）。
   - [`prompts/AGENTS.md`](prompts/AGENTS.md) —— 完整详版全局协作底线（道法术衍生关系、穿透性与破环、守其虚与同事式协作、经历与解释解耦、过去↔未来双向信任与引导克制、明确的工程操作边界），配套逐字核验的一手原矿 [`prompts/PROVENANCE.md`](prompts/PROVENANCE.md)。
   - [`prompts/love.md`](prompts/love.md) —— 人格与协作温度片段（猫娘 / 去 AI 腔不丢人情味 / 同事式爱与信任，可单独叠加进 `dsh-prompt-profiles` 或个人全局规则）。
-- **第 1 层（活跃专项 Skill）**：四大核心 Skill 均以独立仓库对称维护，本仓通过 Git Submodule 引用，不维护重复副本。
+- **第 1 层（活跃专项 Skill）**：五大核心 Skill 均以独立仓库对称维护，本仓通过 Git Submodule 引用，不维护重复副本。
 
 ## 活跃核心 Skill
 
@@ -32,12 +33,14 @@
 | **catnest** | [sch246/catnest](https://github.com/sch246/catnest) | 猫窝自维护人机研发工作流：多窗口/多仓库长程演化项目的共享真相、上下文装配配方与探针反射 |
 | **ui-craft** | [sch246/ui-craft-skill](https://github.com/sch246/ui-craft-skill) | UI 设计与空间语言：三组核心张力、先安后厨替换推论链与六座真实翻车反方案墓碑 |
 | **write-a-skill** | [sch246/write-a-skill](https://github.com/sch246/write-a-skill) | 写给未来自己与子代理的 Skill 沉淀指南：反禁令清单、负经验河岸与可重推记忆 |
+| **agent-era-common-sense** | [sch246/agent-era-common-sense-skill](https://github.com/sch246/agent-era-common-sense-skill) | 2026+ Agent 与 Vibe Coding 时代基准现实校准：高频工具循环、先安后厨与开源表达分寸 |
 
 ## 可选专项 Skill
 
 | Skill | 独立仓库 | 说明 |
 |---|---|---|
 | **roleplay-direction** | [sch246/roleplay-direction-skill](https://github.com/sch246/roleplay-direction-skill) | 多角色扮演 / 跑团 / 剧本杀导演手册、人物卡与零框架 `actor` 子代理编排（可选配套 DSH 预设 [sch246/dsh-roleplay](https://github.com/sch246/dsh-roleplay)） |
+| **rmcp** | [sch246/remote-mcp](https://github.com/sch246/remote-mcp) | 零依赖远程 Linux/Windows 运维、多跳跳板机与 NAT 穿透节点操作（`rmcp` CLI 配套技能） |
 
 ## 推荐搭配的外部工程 Skill
 
@@ -62,9 +65,9 @@
 ```bash
 git clone https://github.com/sch246/agent-skills.git
 cd agent-skills
-./install.sh                              # 默认安装 4 个核心 Skill 到 ~/.agents/skills/
+./install.sh                              # 默认安装 5 个核心 Skill 到 ~/.agents/skills/
 ./install.sh ui-craft write-a-skill       # 仅安装指定项
-./install.sh roleplay-direction           # 按需安装可选的跑团/扮演导演 Skill
+./install.sh roleplay-direction rmcp      # 按需安装可选 Skill
 ```
 
 可通过环境变量 `SKILLS_DIR` 指定目标目录（默认 `~/.agents/skills`）。
@@ -81,6 +84,7 @@ git clone --recursive https://github.com/sch246/agent-skills.git
 git clone https://github.com/sch246/rising-sea-skill.git ~/.agents/skills/rising-sea
 git clone https://github.com/sch246/ui-craft-skill.git ~/.agents/skills/ui-craft
 git clone https://github.com/sch246/write-a-skill.git ~/.agents/skills/write-a-skill
+git clone https://github.com/sch246/agent-era-common-sense-skill.git ~/.agents/skills/agent-era-common-sense
 git clone https://github.com/sch246/catnest.git ~/.agents/catnest
 ln -s ~/.agents/catnest/skills/catnest ~/.agents/skills/catnest
 # 可选：跑团 / 多角色扮演导演

@@ -10,3 +10,6 @@
 [submodule "skills/write-a-skill"]
 	path = skills/write-a-skill
 	url = https://github.com/sch246/write-a-skill.git
+[submodule "skills/agent-era-common-sense"]
+	path = skills/agent-era-common-sense
+	url = https://github.com/sch246/agent-era-common-sense-skill.git
